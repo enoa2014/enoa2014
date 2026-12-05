@@ -9,9 +9,15 @@ Turn a single 2D background image into a real-time, walkable 3D WebGL scene with
 - **Tech:** Three.js, `@pixiv/three-vrm`, Microsoft MoGe-2 monocular depth estimation, RANSAC ground-plane fitting, A* pathfinding, `camera.setViewOffset` zero-parallax follow rig, and image-aware shadow lighting.
 - Supports both **MoGe-2 auto-calibrated depth meshes** (`?scene=yard`) and **hand-calibrated proxy geometry** (`?scene=hand`).
 
-### [3D Paper Pop-Up Bookshelf](https://books.416955676.xyz) (Live WebGL PWA)
+| Live WebGL Scene | MoGe-2 Depth Mesh & Walkable Grid (`G`) |
+|---|---|
+| [![Single-Image VRM Demo](https://raw.githubusercontent.com/enoa2014/single-image-vrm/main/docs/preview-demo.jpg)](https://enoa2014.github.io/single-image-vrm/) | [![MoGe-2 Depth Mesh](https://raw.githubusercontent.com/enoa2014/single-image-vrm/main/docs/preview-depth-mesh.jpg)](https://enoa2014.github.io/single-image-vrm/) |
+
+### [3D Paper Pop-Up Bookshelf](https://books.416955676.xyz) (Live WebGL PWA · 82+ Books · EN/CN)
 Data-driven 3D paper-craft pop-up books in the browser — interactive pull-tabs, folding spreads, WebAudio procedural foley synthesis, synchronized word-level narration, and custom drawing projected onto 3D paper cutouts.
 - **Tech:** Three.js, WebAudio API, zero-build ES modules, Cloudflare Pages.
+
+[![3D Paper Pop-Up Bookshelf Live](assets/popup-books-preview.jpg)](https://books.416955676.xyz)
 
 ### [Reading Garden V3](https://github.com/enoa2014/reading-garden-v3)
 Zero-build, configuration-driven interactive reading platform with a companion local authoring studio.
